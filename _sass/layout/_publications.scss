@@ -59,7 +59,7 @@ html[data-theme="dark"] {
 
 .pub-year__title {
   font-size: $type-size-4;
-  color: var(--global-text-color-light);
+  color: var(--global-text-color);
   margin: 1.2em 0 0.4em;
   padding-bottom: 0.3em;
   border-bottom: 1px solid var(--global-border-color);
@@ -127,7 +127,8 @@ html[data-theme="dark"] {
 
 .pub__venue {
   font-style: italic;
-  color: var(--global-text-color-light);
+  color: var(--global-text-color);
+  opacity: 0.8;
 }
 
 .pub__links {
@@ -139,7 +140,7 @@ html[data-theme="dark"] {
 
 .pub__btn {
   font-size: $type-size-6;
-  text-decoration: none;
+  text-decoration: none !important;
   padding: 0.3em 0.7em;
   border: 1px solid var(--global-border-color);
   border-radius: $border-radius;

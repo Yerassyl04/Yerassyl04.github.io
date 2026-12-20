@@ -6,17 +6,75 @@ author_profile: true
 ---
 
 {% include base_path %}
+{% assign pubs = site.publications | sort: "date" | reverse %}
 
-<div class="wordwrap">Publication list based on my <a href="https://openalex.org/authors/A5114314796">OpenAlex profile</a> (<a href="https://orcid.org/0009-0001-8723-3688">ORCID</a>).</div>
+<p class="pubs-intro">My published work, newest first. You can also find my articles on my <a href="https://openalex.org/authors/A5114314796">OpenAlex profile</a> and <a href="https://orcid.org/0009-0001-8723-3688">ORCID</a>.</p>
 
-{% for category in site.publication_category %}
-  {% assign title_shown = false %}
-  {% for post in site.publications reversed %}
-    {% if post.category != category[0] %}{% continue %}{% endif %}
-    {% unless title_shown %}
-      <h2>{{ category[1].title }}</h2><hr />
-      {% assign title_shown = true %}
-    {% endunless %}
-    {% include archive-single.html %}
+<div class="pub-filters" role="group" aria-label="Filter publications by type">
+  <button type="button" class="pub-filter is-active" data-filter="all" aria-pressed="true">All <span class="pub-filter__count">{{ pubs.size }}</span></button>
+  {% for category in site.publication_category %}
+    {% assign n = pubs | where: "category", category[0] | size %}
+    {% if n > 0 %}
+  <button type="button" class="pub-filter" data-filter="{{ category[0] }}" aria-pressed="false">{{ category[1].title }} <span class="pub-filter__count">{{ n }}</span></button>
+    {% endif %}
   {% endfor %}
+</div>
+
+{% assign current_year = "" %}
+{% for post in pubs %}
+  {% assign year = post.date | date: "%Y" %}
+  {% if year != current_year %}
+    {% unless forloop.first %}</div>{% endunless %}
+<div class="pub-year" data-year="{{ year }}">
+  <h2 class="pub-year__title">{{ year }}</h2>
+    {% assign current_year = year %}
+  {% endif %}
+  <article class="pub" data-category="{{ post.category }}">
+    <h3 class="pub__title"><a href="{{ post.paperurl }}">{{ post.title }}</a></h3>
+    <p class="pub__authors">
+      {%- for a in post.authors -%}
+        {%- if a == site.author.name -%}<strong>{{ a }}</strong>{%- else -%}{{ a }}{%- endif -%}
+        {%- unless forloop.last %}, {% endunless -%}
+      {%- endfor -%}
+    </p>
+    <p class="pub__meta">
+      <span class="pub__badge pub__badge--{{ post.category }}">{{ site.publication_category[post.category].badge }}</span>
+      <span class="pub__venue">{{ post.venue }}, {{ year }}</span>
+    </p>
+    <p class="pub__links">
+      {% if post.paperurl %}<a class="pub__btn" href="{{ post.paperurl }}"><i class="fas fa-file-alt" aria-hidden="true"></i> Paper</a>{% endif %}
+      <a class="pub__btn" href="{{ base_path }}{{ post.url }}"><i class="fas fa-link" aria-hidden="true"></i> Details</a>
+    </p>
+    {% if post.abstract %}
+    <details class="pub__abstract">
+      <summary>Abstract</summary>
+      <p>{{ post.abstract }}</p>
+    </details>
+    {% endif %}
+  </article>
+  {% if forloop.last %}</div>{% endif %}
 {% endfor %}
+
+<script>
+(function () {
+  var buttons = document.querySelectorAll('.pub-filter');
+  var pubs = document.querySelectorAll('.pub');
+  var years = document.querySelectorAll('.pub-year');
+  function apply(filter) {
+    buttons.forEach(function (b) {
+      var on = b.getAttribute('data-filter') === filter;
+      b.classList.toggle('is-active', on);
+      b.setAttribute('aria-pressed', on ? 'true' : 'false');
+    });
+    pubs.forEach(function (p) {
+      p.hidden = !(filter === 'all' || p.getAttribute('data-category') === filter);
+    });
+    years.forEach(function (y) {
+      y.hidden = !y.querySelector('.pub:not([hidden])');
+    });
+  }
+  buttons.forEach(function (b) {
+    b.addEventListener('click', function () { apply(b.getAttribute('data-filter')); });
+  });
+})();
+</script>

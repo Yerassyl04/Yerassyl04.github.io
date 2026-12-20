@@ -1,0 +1,155 @@
+/* ==========================================================================
+   PUBLICATIONS LIST
+   ========================================================================== */
+
+.pubs-intro {
+  margin-bottom: 1em;
+}
+
+.pub-filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5em;
+  margin: 0 0 1.5em;
+}
+
+.pub-filter {
+  font-family: inherit;
+  font-size: $type-size-6;
+  line-height: 1;
+  padding: 0.55em 1em;
+  border: 1px solid var(--global-base-color);
+  border-radius: 999px;
+  background: transparent;
+  color: var(--global-base-color);
+  cursor: pointer;
+  transition: $global-transition;
+
+  &:hover {
+    background: var(--global-border-color);
+  }
+
+  &.is-active {
+    background: var(--global-base-color);
+    color: #fff;
+    font-weight: bold;
+  }
+}
+
+.pub-filter__count {
+  font-weight: normal;
+  opacity: 0.8;
+  margin-left: 0.2em;
+}
+
+.pub-year__title {
+  font-size: $type-size-4;
+  color: var(--global-text-color-light);
+  margin: 1.2em 0 0.4em;
+  padding-bottom: 0.3em;
+  border-bottom: 1px solid var(--global-border-color);
+}
+
+.pub {
+  margin: 0 0 1.6em;
+
+  p {
+    margin: 0.25em 0;
+  }
+}
+
+.pub__title {
+  font-size: $type-size-5;
+  margin: 1em 0 0.3em;
+  line-height: 1.35;
+
+  a {
+    text-decoration: none;
+    color: var(--global-base-color);
+
+    &:hover {
+      text-decoration: underline;
+    }
+  }
+}
+
+.pub__authors {
+  font-size: $type-size-6;
+  color: var(--global-text-color);
+
+  strong {
+    font-weight: bold;
+  }
+}
+
+.pub__meta {
+  font-size: $type-size-6;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5em;
+}
+
+.pub__badge {
+  display: inline-block;
+  font-size: $type-size-7;
+  font-weight: bold;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+  padding: 0.25em 0.5em;
+  border-radius: 3px;
+  color: #fff;
+  background: #6c757d;
+
+  &--manuscripts {
+    background: #1f6f9f;
+  }
+
+  &--conferences {
+    background: #2e8b57;
+  }
+}
+
+.pub__venue {
+  font-style: italic;
+  color: var(--global-text-color-light);
+}
+
+.pub__links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5em;
+  margin-top: 0.5em !important;
+}
+
+.pub__btn {
+  font-size: $type-size-6;
+  text-decoration: none;
+  padding: 0.3em 0.7em;
+  border: 1px solid var(--global-border-color);
+  border-radius: $border-radius;
+  color: var(--global-base-color);
+
+  &:hover {
+    border-color: var(--global-base-color);
+  }
+
+  i {
+    margin-right: 0.2em;
+  }
+}
+
+.pub__abstract {
+  font-size: $type-size-6;
+  margin-top: 0.5em;
+
+  summary {
+    cursor: pointer;
+    color: var(--global-text-color-light);
+  }
+
+  p {
+    margin-top: 0.5em;
+    text-align: justify;
+  }
+}

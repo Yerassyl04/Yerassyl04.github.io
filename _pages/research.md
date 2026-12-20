@@ -34,10 +34,10 @@ Topic map
     <span class="viz-legend__item"><span class="viz-swatch viz-swatch--s2"></span>Physical Sciences</span>
     <span class="viz-legend__item"><span class="viz-swatch viz-swatch--paper"></span>Paper</span>
   </div>
-  <div class="viz-frame"><svg id="topic-map" role="img" aria-label="Network of papers and their research topics"></svg></div>
+  <div class="viz-frame"><svg id="viz-topic-map" role="img" aria-label="Network of papers and their research topics"></svg></div>
   <details class="viz-table">
     <summary>View as table</summary>
-    <table id="topic-table"><thead><tr><th>Topic</th><th>Field</th><th>Papers</th></tr></thead><tbody></tbody></table>
+    <table id="viz-topic-table"><thead><tr><th>Topic</th><th>Field</th><th>Papers</th></tr></thead><tbody></tbody></table>
   </details>
 </div>
 
@@ -45,10 +45,10 @@ Co-authorship network
 ======
 <div class="viz-root">
   <p class="viz-caption">Everyone I have published with. Circle size shows the number of joint papers; lines link authors who wrote a paper together. Hover or tap a name to see shared papers.</p>
-  <div class="viz-frame"><svg id="coauthor-map" role="img" aria-label="Co-authorship network"></svg></div>
+  <div class="viz-frame"><svg id="viz-coauthor-map" role="img" aria-label="Co-authorship network"></svg></div>
   <details class="viz-table">
     <summary>View as table</summary>
-    <table id="coauthor-table"><thead><tr><th>Co-author</th><th>Joint papers</th></tr></thead><tbody></tbody></table>
+    <table id="viz-coauthor-table"><thead><tr><th>Co-author</th><th>Joint papers</th></tr></thead><tbody></tbody></table>
   </details>
 </div>
 

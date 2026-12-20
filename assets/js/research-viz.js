@@ -82,7 +82,7 @@
       .force("center", d3.forceCenter(width / 2, height / 2))
       .force("x", d3.forceX(width / 2).strength(0.06))
       .force("y", d3.forceY(height / 2).strength(0.09))
-      .force("collide", d3.forceCollide().radius(function (d) { return d.r + (d.labelPad || 4); }));
+      .force("collide", d3.forceCollide().radius(function (d) { return d.collide || d.r + (d.labelPad || 4); }).iterations(2));
 
     var link = svg
       .append("g")
@@ -156,7 +156,8 @@
     sim.on("tick", function () {
       nodes.forEach(function (d) {
         var m = d.r + 4;
-        d.x = Math.max(m, Math.min(width - m, d.x));
+        var mx = d.showLabel && d.label ? Math.max(m, d.label.length * 3.1 + 4) : m;
+        d.x = Math.max(mx, Math.min(width - mx, d.x));
         d.y = Math.max(m, Math.min(height - m - (d.showLabel ? 16 : 0), d.y));
       });
       link
@@ -170,7 +171,7 @@
 
   /* ---------- topic map ---------- */
   function renderTopicMap(works) {
-    var svgEl = document.getElementById("topic-map");
+    var svgEl = document.getElementById("viz-topic-map");
     if (!svgEl) return;
     var nodes = [];
     var links = [];
@@ -196,6 +197,7 @@
       t.r = 7 + 5 * t.papers.length;
       t.showLabel = true;
       t.labelPad = 18;
+      t.collide = Math.max(t.r + 18, t.label.length * 3.2);
       t.cls = "viz-node--topic " + (t.domain === "Physical Sciences" ? "viz-s2" : "viz-s1");
       t.aria = t.label + ", " + t.field + ", " + t.papers.length + " paper(s)";
       nodes.push(t);
@@ -203,8 +205,8 @@
 
     forceGraph(svgEl, nodes, links, {
       height: window.innerWidth < 600 ? 520 : 460,
-      linkDistance: 55,
-      charge: -260,
+      linkDistance: 45,
+      charge: -200,
       tip: function (d) {
         if (d.kind === "paper") {
           return "<strong>" + escapeHtml(d.title) + "</strong><br>" + d.year;
@@ -217,7 +219,7 @@
       }
     });
 
-    var tbody = document.querySelector("#topic-table tbody");
+    var tbody = document.querySelector("#viz-topic-table tbody");
     if (tbody) {
       tbody.innerHTML = Object.keys(topics)
         .map(function (k) { return topics[k]; })
@@ -231,7 +233,7 @@
 
   /* ---------- co-authorship network ---------- */
   function renderCoauthors() {
-    var svgEl = document.getElementById("coauthor-map");
+    var svgEl = document.getElementById("viz-coauthor-map");
     if (!svgEl) return;
     var me = DATA.me;
     var people = {};
@@ -266,7 +268,7 @@
         papers: people[name].papers,
         r: isMe ? 16 : 5 + 3 * n,
         showLabel: isMe || n >= 2,
-        labelPad: isMe || n >= 2 ? 16 : 3,
+        labelPad: isMe || n >= 2 ? 30 : 6,
         cls: isMe ? "viz-node--me" : "viz-node--coauthor",
         aria: isMe ? name : name + ", " + n + " joint paper(s)"
       };
@@ -275,14 +277,14 @@
     var links = Object.keys(pairs).map(function (key) {
       var ab = key.split("||");
       var touchesMe = ab[0] === me || ab[1] === me;
-      return { source: ab[0], target: ab[1], width: touchesMe ? 1 + pairs[key] : 0.6, cls: touchesMe ? "" : "is-faint" };
+      return { source: ab[0], target: ab[1], n: pairs[key], touchesMe: touchesMe, width: touchesMe ? 1 + pairs[key] : 0.6, cls: touchesMe ? "" : "is-faint" };
     });
 
     forceGraph(svgEl, nodes, links, {
-      height: window.innerWidth < 600 ? 560 : 520,
-      linkDistance: 70,
-      linkStrength: 0.25,
-      charge: -150,
+      height: window.innerWidth < 600 ? 520 : 480,
+      linkDistance: function (l) { return l.touchesMe ? 150 - 25 * l.n : 70; },
+      linkStrength: function (l) { return l.touchesMe ? 0.7 : 0.06; },
+      charge: -320,
       tip: function (d) {
         var head = "<strong>" + escapeHtml(d.label) + "</strong><br>";
         if (d.isMe) return head + d.papers.length + " papers";
@@ -292,7 +294,7 @@
     });
     d3.select(svgEl).selectAll(".viz-links line").classed("is-faint", function (d) { return d.cls === "is-faint"; });
 
-    var tbody = document.querySelector("#coauthor-table tbody");
+    var tbody = document.querySelector("#viz-coauthor-table tbody");
     if (tbody) {
       tbody.innerHTML = nodes
         .filter(function (n) { return !n.isMe; })

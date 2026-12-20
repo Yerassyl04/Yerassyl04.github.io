@@ -1,0 +1,34 @@
+---
+layout: archive
+title: "Projects"
+permalink: /projects/
+author_profile: true
+redirect_from:
+  - /guides/
+---
+
+{% include base_path %}
+
+<div class="projects">
+{% for p in site.data.projects %}
+  <article class="project">
+    <a class="project__poster" href="{{ base_path }}/images/projects/{{ p.poster }}" title="Open poster">
+      <img src="{{ base_path }}/images/projects/{{ p.poster }}" alt="Poster: {{ p.title }}" loading="lazy">
+    </a>
+    <div class="project__body">
+      <h2 class="project__title">{{ p.title }}</h2>
+      <p class="project__summary">{{ p.summary }}</p>
+      {% if p.highlights %}
+      <ul class="project__highlights">
+        {% for h in p.highlights %}<li>{{ h }}</li>{% endfor %}
+      </ul>
+      {% endif %}
+      <p class="project__stack">{% for s in p.stack %}<span class="project__tag">{{ s }}</span>{% endfor %}</p>
+      <p class="project__links">
+        {% if p.github %}<a class="pub__btn" href="{{ p.github }}"><i class="fab fa-github" aria-hidden="true"></i> Code</a>{% endif %}
+        <a class="pub__btn" href="{{ base_path }}/images/projects/{{ p.poster }}"><i class="fas fa-image" aria-hidden="true"></i> Poster</a>
+      </p>
+    </div>
+  </article>
+{% endfor %}
+</div>

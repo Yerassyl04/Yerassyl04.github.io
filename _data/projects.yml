@@ -1,0 +1,36 @@
+- title: "SamrukAI — Investment Analytics Platform"
+  poster: samrukai-poster.jpg
+  github: https://github.com/Yerassyl04/SamrukAI
+  summary: >
+    Analytics platform for exploring stocks, running ML price forecasts, and analyzing
+    Black–Litterman optimized portfolios, with a context-aware LLM assistant for
+    interpreting ML and optimization results.
+  highlights:
+    - "ML price prediction (ElasticNet, Random Forest, Linear Regression) with forecast overlay"
+    - "Black–Litterman optimization with Ledoit–Wolf covariance and efficient frontier"
+    - "Data: 20 US stocks, 7 KASE stocks, and macro factors"
+  stack: [React, TypeScript, FastAPI, SQLAlchemy, scikit-learn, SciPy, Docker]
+
+- title: "ENU Research Finder — Semantic Search over Research Papers"
+  poster: enu-research-finder-poster.jpg
+  github: https://github.com/Yerassyl04/enu-research-finder
+  summary: >
+    Semantic search and recommender over L.N. Gumilyov Eurasian National University
+    research papers from OpenAlex: type a topic or paste an abstract and get the most
+    similar ENU research, with LLM-extracted keywords and relevance explanations.
+  highlights:
+    - "Embedding-based similarity search and expert ranking"
+    - "LLM keyword extraction and “why relevant” explanations"
+    - "Co-authorship network and collaborator finder"
+  stack: [Python, Transformers, NetworkX, OpenAlex API, Streamlit]
+
+- title: "BeineTanu — Face Recognition and Anti-Spoofing"
+  poster: beinetanu-poster.jpg
+  github: https://github.com/Yerassyl04/BeineTanu
+  summary: >
+    Integrated face recognition and anti-spoofing system for real-time authentication in
+    virtual systems: it recognizes users by name and detects whether a face is real or a spoof.
+  highlights:
+    - "Real-time face recognition and liveness detection"
+    - "Applications: virtual assessment, attendance, testing, and online communication"
+  stack: [Python, OpenCV, Deep learning, Computer vision]

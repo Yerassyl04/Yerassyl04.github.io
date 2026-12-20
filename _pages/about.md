@@ -1,16 +1,26 @@
 ---
 permalink: /
-title: "About"
+title: "About me"
 author_profile: true
 redirect_from:
   - /about/
   - /about.html
 ---
 
-I am a master's student in Applied Artificial Intelligence at the School of Artificial Intelligence and Data Science, Astana IT University (since September 2026). I received my B.Sc. in Information Systems from L.N. Gumilyov Eurasian National University (2022–2026, GPA 3.92), including an exchange semester at Universiti Malaya.
+I am a Master's student in Applied Artificial Intelligence at the School of AI and Data Science of Astana IT University, Kazakhstan. My primary research interests lie at the intersection of Machine Learning, Artificial Intelligence, and Data Science. More specifically, I am interested in the application of machine learning and statistical methods to financial forecasting, deepfake detection, and decision-making.
 
-My research interests include machine learning, artificial intelligence, business analytics, data analysis, and financial technologies. I have co-authored peer-reviewed publications on econometric modeling, exchange-rate forecasting, natural language processing for the Kazakh language, and AI in education.
+I am also a Machine Learning and AI Instructor at ITECH Research, where I developed and currently teach the “Machine Learning and AI” course and mentor students on their projects.
 
-I work as a Machine Learning & AI Instructor at ITECHRESEARCH, where I developed the course curriculum and mentor students and interns. Previously, I was a Junior Research Assistant at L.N. Gumilyov Eurasian National University on grant project AP26196337.
+Previously, I was a Junior Research Assistant at L.N. Gumilyov Eurasian National University, where I worked on the application of fuzzy logic and computational methods to the study of intersectoral imbalances in Kazakhstan's economy.
 
-I am a recipient of the Presidential Scholarship of the Republic of Kazakhstan and the ENU Endowment Fund Scholarship in the Young Researcher category.
+I received my Bachelor's degree in Information Systems from L.N. Gumilyov Eurasian National University, where I was awarded the ENU Endowment Fund Scholarship in the Young Researcher category. During my undergraduate studies, I also spent a semester at Universiti Malaya, Malaysia, as part of the ENU Students Ambassador mobility program.
+
+You can find my publications on [ResearchGate](https://www.researchgate.net/profile/Yerassyl-Iskakov) and [ORCID](https://orcid.org/0009-0001-8723-3688), or explore my projects on [GitHub](https://github.com/Yerassyl04).
+
+Education
+======
+* **M.Sc. in Applied Artificial Intelligence**, Astana IT University, Kazakhstan (2026 – present)  
+  Thesis: “Development of a Multimodal Model for Deepfake Content Detection” (in progress)
+* **B.Sc. in Information Systems**, L.N. Gumilyov Eurasian National University, Kazakhstan (2022 – 2026)  
+  Thesis: “Analysis and Forecasting of the Profitability of Kazakhstani Companies Using Machine Learning Methods for Investment Portfolio Optimization”
+* **Exchange Student**, Universiti Malaya, Kuala Lumpur, Malaysia (2025)

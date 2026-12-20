@@ -11,8 +11,10 @@ Education
 ======
 * **M.Sc. in Applied Artificial Intelligence**, Astana IT University, Astana, Kazakhstan, Sep 2026 – present
   * School of Artificial Intelligence and Data Science
+  * Thesis: “Development of a Multimodal Model for Deepfake Content Detection” (in progress)
 * **B.Sc. in Information Systems** (B057 — Information Technologies), L.N. Gumilyov Eurasian National University, Astana, Kazakhstan, Aug 2022 – Jul 2026
   * GPA 3.92 / 4.0
+  * Thesis: “Analysis and Forecasting of the Profitability of Kazakhstani Companies Using Machine Learning Methods for Investment Portfolio Optimization”
 * **Academic Mobility Program**, Universiti Malaya, Kuala Lumpur, Malaysia, Mar 2025 – Jul 2025
   * Semester abroad under the ENU Students Ambassador initiative
 

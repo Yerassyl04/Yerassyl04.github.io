@@ -179,7 +179,7 @@
   background: #fff;
   border: 1px solid var(--global-border-color);
   border-radius: 8px;
-  text-decoration: none;
+  text-decoration: none !important;
   transition: $global-transition;
 
   &:hover {
@@ -200,6 +200,7 @@
     letter-spacing: 0.02em;
     color: #222;
     white-space: nowrap;
+    text-decoration: none;
   }
 
   img + span {

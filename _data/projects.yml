@@ -1,5 +1,5 @@
 - title: "SamrukAI — Investment Analytics Platform"
-  poster: samrukai-poster.jpg
+  image: samrukai.jpg
   github: https://github.com/Yerassyl04/SamrukAI
   summary: >
     Analytics platform for exploring stocks, running ML price forecasts, and analyzing
@@ -12,7 +12,7 @@
   stack: [React, TypeScript, FastAPI, SQLAlchemy, scikit-learn, SciPy, Docker]
 
 - title: "ENU Research Finder — Semantic Search over Research Papers"
-  poster: enu-research-finder-poster.jpg
+  image: enu-research-finder.jpg
   github: https://github.com/Yerassyl04/enu-research-finder
   summary: >
     Semantic search and recommender over L.N. Gumilyov Eurasian National University
@@ -25,7 +25,7 @@
   stack: [Python, Transformers, NetworkX, OpenAlex API, Streamlit]
 
 - title: "BeineTanu — Face Recognition and Anti-Spoofing"
-  poster: beinetanu-poster.jpg
+  image: beinetanu.jpg
   github: https://github.com/Yerassyl04/BeineTanu
   summary: >
     Integrated face recognition and anti-spoofing system for real-time authentication in

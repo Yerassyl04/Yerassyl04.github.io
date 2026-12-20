@@ -12,11 +12,11 @@ redirect_from:
 <div class="projects">
 {% for p in site.data.projects %}
   <article class="project">
-    <a class="project__poster" href="{{ base_path }}/images/projects/{{ p.poster }}" title="Open poster">
-      <img src="{{ base_path }}/images/projects/{{ p.poster }}" alt="Poster: {{ p.title }}" loading="lazy">
+    <a class="project__image" href="{{ p.github }}" tabindex="-1" aria-hidden="true">
+      <img src="{{ base_path }}/images/projects/{{ p.image }}" alt="" loading="lazy">
     </a>
     <div class="project__body">
-      <h2 class="project__title">{{ p.title }}</h2>
+      <h2 class="project__title"><a href="{{ p.github }}">{{ p.title }}</a></h2>
       <p class="project__summary">{{ p.summary }}</p>
       {% if p.highlights %}
       <ul class="project__highlights">
@@ -24,10 +24,7 @@ redirect_from:
       </ul>
       {% endif %}
       <p class="project__stack">{% for s in p.stack %}<span class="project__tag">{{ s }}</span>{% endfor %}</p>
-      <p class="project__links">
-        {% if p.github %}<a class="pub__btn" href="{{ p.github }}"><i class="fab fa-github" aria-hidden="true"></i> Code</a>{% endif %}
-        <a class="pub__btn" href="{{ base_path }}/images/projects/{{ p.poster }}"><i class="fas fa-image" aria-hidden="true"></i> Poster</a>
-      </p>
+      {% if p.github %}<p class="project__links"><a class="pub__btn" href="{{ p.github }}"><i class="fab fa-github" aria-hidden="true"></i> Code</a></p>{% endif %}
     </div>
   </article>
 {% endfor %}

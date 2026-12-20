@@ -28,6 +28,7 @@ Experience
 
 Publications
 ======
+1. **Iskakov, Y.**, Shekerbek, A., Nazyrova, A., Lamasheva, Zh., & Durbenov, R. (2026). Machine learning-based portfolio optimization using cross-sectional signals: Evidence from the NSE market. *Engineering, Technology & Applied Science Research*, 16(4), 37880–37888. [doi:10.48084/etasr.19240](https://doi.org/10.48084/etasr.19240)
 1. Abdrakhmanova, S., **Iskakov, Y.**, Negay, N., Maigeldiyeva, S., & Toleubay, D. (2026). Impact of tailored animations on cognitive drive and science literacy in Kazakhstan primary education. *Frontiers in Education*, 11, 1878612. [doi:10.3389/feduc.2026.1878612](https://doi.org/10.3389/feduc.2026.1878612)
 2. Nazyrova, A. Ye., Zhumabayeva, A. S., Zhartybayeva, M. G., **Iskakov, Y. K.**, & Lamasheva, Zh. B. (2026). Evaluating land use transitions through data-driven agent-based modeling with random forest classification. *Vestnik Akademii grazhdanskoi aviatsii*, 1(40). [doi:10.53364/24138614_2026_40_1_17](https://doi.org/10.53364/24138614_2026_40_1_17)
 3. Lamasheva, Zh., Makhazhanova, U., Kassekeyeva, A., & **Iskakov, Y.** (2025). Multinomial Naive Bayes for Kazakh language spam detection: A case study with morphological analysis. *Vestnik Akademii grazhdanskoi aviatsii*, 3(38), 173–184. [doi:10.53364/24138614_2025_38_3_14](https://doi.org/10.53364/24138614_2025_38_3_14)

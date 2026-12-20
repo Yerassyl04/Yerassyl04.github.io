@@ -4,3 +4,19 @@ title: "Publications"
 permalink: /publications/
 author_profile: true
 ---
+
+{% include base_path %}
+
+<div class="wordwrap">Publication list based on my <a href="https://openalex.org/authors/A5114314796">OpenAlex profile</a> (<a href="https://orcid.org/0009-0001-8723-3688">ORCID</a>).</div>
+
+{% for category in site.publication_category %}
+  {% assign title_shown = false %}
+  {% for post in site.publications reversed %}
+    {% if post.category != category[0] %}{% continue %}{% endif %}
+    {% unless title_shown %}
+      <h2>{{ category[1].title }}</h2><hr />
+      {% assign title_shown = true %}
+    {% endunless %}
+    {% include archive-single.html %}
+  {% endfor %}
+{% endfor %}

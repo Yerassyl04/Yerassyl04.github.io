@@ -1,0 +1,201 @@
+/* ==========================================================================
+   RESEARCH VISUALIZATIONS
+   ========================================================================== */
+
+.viz-root {
+  --viz-surface: #ffffff;
+  --viz-text: #191919;
+  --viz-text-2: #666666;
+  --viz-grid: #e3e3e3;
+  --viz-s1: #257de0;  // Social Sciences (categorical slot 1)
+  --viz-s2: #f47230;  // Physical Sciences (categorical slot 2)
+  --viz-paper: #8a8a8a;
+  --viz-me: #0a58ca;
+  --viz-coauthor: #6aabf1;
+  margin: 0.5em 0 2em;
+}
+
+html[data-theme="dark"] .viz-root {
+  --viz-surface: #1e2229;
+  --viz-text: #efefef;
+  --viz-text-2: #a8a8a8;
+  --viz-grid: #3a3f47;
+  --viz-s1: #338ced;
+  --viz-s2: #e76624;
+  --viz-paper: #9c9c9c;
+  --viz-me: #4d9fff;
+  --viz-coauthor: #2370cd;
+}
+
+/* metric tiles */
+.rm-tiles {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 0.75em;
+
+  @include breakpoint(max-width $small) {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+.rm-tile {
+  display: flex;
+  flex-direction: column;
+  gap: 0.2em;
+  padding: 0.9em 1em;
+  border: 1px solid var(--global-border-color);
+  border-radius: 8px;
+}
+
+.rm-tile__value {
+  font-size: $type-size-2;
+  font-weight: bold;
+  line-height: 1;
+  color: var(--global-text-color);
+  font-variant-numeric: tabular-nums;
+}
+
+.rm-tile__label {
+  font-size: $type-size-6;
+  color: var(--global-text-color);
+  opacity: 0.75;
+}
+
+.viz-source,
+.viz-caption {
+  font-size: $type-size-6;
+  color: var(--global-text-color);
+  opacity: 0.85;
+  margin: 0.6em 0;
+}
+
+/* legend */
+.viz-legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1em;
+  font-size: $type-size-6;
+  color: var(--global-text-color);
+  margin-bottom: 0.5em;
+}
+
+.viz-legend__item {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4em;
+}
+
+.viz-swatch {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  display: inline-block;
+
+  &--s1 { background: var(--viz-s1); }
+  &--s2 { background: var(--viz-s2); }
+  &--paper { background: var(--viz-paper); width: 8px; height: 8px; }
+}
+
+/* graph frame */
+.viz-frame {
+  border: 1px solid var(--global-border-color);
+  border-radius: 8px;
+  overflow: hidden;
+  background: var(--viz-surface);
+
+  svg {
+    display: block;
+    width: 100%;
+    touch-action: none;
+  }
+}
+
+.viz-links line {
+  stroke: var(--viz-grid);
+  stroke-linecap: round;
+  transition: opacity 0.15s;
+
+  &.is-faint { stroke-opacity: 0.5; }
+  &.is-hot { stroke: var(--viz-text-2); stroke-opacity: 1; }
+  &.is-dim { opacity: 0.15; }
+}
+
+.viz-node {
+  cursor: grab;
+  outline: none;
+  transition: opacity 0.15s;
+
+  &.is-dim { opacity: 0.2; }
+
+  .viz-hit { fill: transparent; }
+
+  .viz-dot {
+    stroke: var(--viz-surface);
+    stroke-width: 2px;
+  }
+
+  &:focus-visible .viz-dot {
+    stroke: var(--viz-text);
+  }
+}
+
+.viz-node--paper .viz-dot { fill: var(--viz-paper); }
+.viz-node--topic.viz-s1 .viz-dot { fill: var(--viz-s1); }
+.viz-node--topic.viz-s2 .viz-dot { fill: var(--viz-s2); }
+.viz-node--me .viz-dot { fill: var(--viz-me); }
+.viz-node--coauthor .viz-dot { fill: var(--viz-coauthor); }
+
+.viz-label {
+  font-size: 11px;
+  fill: var(--viz-text);
+  paint-order: stroke;
+  stroke: var(--viz-surface);
+  stroke-width: 3px;
+  stroke-linejoin: round;
+  pointer-events: none;
+}
+
+.viz-node--me .viz-label {
+  font-weight: bold;
+  font-size: 12px;
+}
+
+/* tooltip */
+.viz-tooltip {
+  position: fixed;
+  z-index: 50;
+  max-width: 320px;
+  padding: 0.55em 0.75em;
+  font-size: 13px;
+  line-height: 1.4;
+  color: var(--global-text-color);
+  background: var(--global-bg-color);
+  border: 1px solid var(--global-dark-border-color);
+  border-radius: 6px;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.15);
+  pointer-events: none;
+
+  .viz-tip-list {
+    display: block;
+    margin-top: 0.3em;
+    font-size: 12px;
+    opacity: 0.85;
+  }
+}
+
+/* table view */
+.viz-table {
+  margin-top: 0.6em;
+  font-size: $type-size-6;
+
+  summary {
+    cursor: pointer;
+    color: var(--global-text-color);
+    opacity: 0.85;
+  }
+
+  table {
+    margin-top: 0.5em;
+    font-size: inherit;
+  }
+}

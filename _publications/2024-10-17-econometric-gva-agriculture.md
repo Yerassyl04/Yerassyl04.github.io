@@ -5,14 +5,14 @@ category: manuscripts
 permalink: /publication/econometric-gva-agriculture
 date: 2024-10-17
 authors:
-  - 'A. B. Tleubayev'
+  - 'Azat Tleubayev'
   - 'Seyit Kerimkhulle'
   - 'Manatzhan Tleuzhanova'
   - 'Aigul Uchkampirova'
   - 'Zhanat Bulakbay'
   - 'Raikhan Mugauina'
   - 'Zhumagul Tazhibayeva'
-  - 'A. Adalbek'
+  - 'Alibek Adalbek'
   - 'Yerassyl Iskakov'
   - 'Daniyar Toleubay'
 venue: 'Econometrics, 12(4), 29'

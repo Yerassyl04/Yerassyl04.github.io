@@ -1,0 +1,209 @@
+{
+ "as_of": "2026-12-21",
+ "metrics": {
+  "h_index": 2,
+  "i10_index": 1,
+  "cited_by_count": 56,
+  "works_count": 7
+ },
+ "works": [
+  {
+   "id": "W4403516370",
+   "title": "Econometric Analysis of the Sustainability and Development of an Alternative Strategy to Gross Value Added in Kazakhstan’s Agricultural Sector",
+   "doi": "https://doi.org/10.3390/econometrics12040029",
+   "year": 2024,
+   "cited_by_count": 46,
+   "topics": [
+    {
+     "id": "T13378",
+     "name": "Agricultural Economy and Food Security in Russia",
+     "score": 0.526,
+     "subfield": "Economics and Econometrics",
+     "field": "Economics, Econometrics and Finance",
+     "domain": "Social Sciences"
+    },
+    {
+     "id": "T10393",
+     "name": "Economic Growth and Productivity",
+     "score": 0.152,
+     "subfield": "Economics and Econometrics",
+     "field": "Economics, Econometrics and Finance",
+     "domain": "Social Sciences"
+    },
+    {
+     "id": "T11805",
+     "name": "Farm Economics and Agricultural Markets",
+     "score": 0.089,
+     "subfield": "Economics and Econometrics",
+     "field": "Economics, Econometrics and Finance",
+     "domain": "Social Sciences"
+    }
+   ]
+  },
+  {
+   "id": "W7170059639",
+   "title": "Impact of tailored animations on cognitive drive and science literacy in Kazakhstan primary education",
+   "doi": "https://doi.org/10.3389/feduc.2026.1878612",
+   "year": 2026,
+   "cited_by_count": 2,
+   "topics": [
+    {
+     "id": "T11516",
+     "name": "Visual and Cognitive Learning Processes",
+     "score": 0.923,
+     "subfield": "Experimental and Cognitive Psychology",
+     "field": "Psychology",
+     "domain": "Social Sciences"
+    },
+    {
+     "id": "T14496",
+     "name": "Educational Technology and E-Learning",
+     "score": 0.037,
+     "subfield": "Information Systems",
+     "field": "Computer Science",
+     "domain": "Physical Sciences"
+    },
+    {
+     "id": "T13412",
+     "name": "Education and Technology Integration",
+     "score": 0.013,
+     "subfield": "Education",
+     "field": "Social Sciences",
+     "domain": "Social Sciences"
+    }
+   ]
+  },
+  {
+   "id": "W4413800742",
+   "title": "Forecasting for Japanese Yen to Dollar Exchange Rate Based on Fuzzy Logic",
+   "doi": "https://doi.org/10.1007/978-3-031-96798-6_3",
+   "year": 2025,
+   "cited_by_count": 8,
+   "topics": [
+    {
+     "id": "T11918",
+     "name": "Forecasting Techniques and Applications",
+     "score": 0.593,
+     "subfield": "Management Science and Operations Research",
+     "field": "Decision Sciences",
+     "domain": "Social Sciences"
+    },
+    {
+     "id": "T11326",
+     "name": "Stock Market Forecasting Methods",
+     "score": 0.204,
+     "subfield": "Management Science and Operations Research",
+     "field": "Decision Sciences",
+     "domain": "Social Sciences"
+    },
+    {
+     "id": "T10820",
+     "name": "Fuzzy Logic and Control Systems",
+     "score": 0.113,
+     "subfield": "Artificial Intelligence",
+     "field": "Computer Science",
+     "domain": "Physical Sciences"
+    }
+   ]
+  },
+  {
+   "id": "W4415980265",
+   "title": "EXCHANGE RATE DYNAMICS OF USD-KZT, EUR-KZT, RUB-KZT, AND CNY-KZT (2000–2024)",
+   "doi": "https://doi.org/10.47533/2025.1606-146x.2-07",
+   "year": 2025,
+   "cited_by_count": 0,
+   "topics": [
+    {
+     "id": "T10007",
+     "name": "Monetary Policy and Economic Impact",
+     "score": 0.681,
+     "subfield": "General Economics, Econometrics and Finance",
+     "field": "Economics, Econometrics and Finance",
+     "domain": "Social Sciences"
+    },
+    {
+     "id": "T10503",
+     "name": "Global Financial Crisis and Policies",
+     "score": 0.199,
+     "subfield": "Finance",
+     "field": "Economics, Econometrics and Finance",
+     "domain": "Social Sciences"
+    },
+    {
+     "id": "T11059",
+     "name": "Market Dynamics and Volatility",
+     "score": 0.071,
+     "subfield": "Economics and Econometrics",
+     "field": "Economics, Econometrics and Finance",
+     "domain": "Social Sciences"
+    }
+   ]
+  },
+  {
+   "id": "W7147333104",
+   "title": "EVALUATING LAND USE TRANSITIONS THROUGH DATA-DRIVEN AGENT-BASED MODELING WITH RANDOM FOREST CLASSIFICATION",
+   "doi": "https://doi.org/10.53364/24138614_2026_40_1_17",
+   "year": 2026,
+   "cited_by_count": 0,
+   "topics": [
+    {
+     "id": "T10226",
+     "name": "Land Use and Ecosystem Services",
+     "score": 0.99,
+     "subfield": "Global and Planetary Change",
+     "field": "Environmental Science",
+     "domain": "Physical Sciences"
+    },
+    {
+     "id": "T13890",
+     "name": "Remote Sensing and Land Use",
+     "score": 0.009,
+     "subfield": "Geography, Planning and Development",
+     "field": "Social Sciences",
+     "domain": "Social Sciences"
+    },
+    {
+     "id": "T13920",
+     "name": "Urban Planning and Valuation",
+     "score": 0.0,
+     "subfield": "Geography, Planning and Development",
+     "field": "Social Sciences",
+     "domain": "Social Sciences"
+    }
+   ]
+  },
+  {
+   "id": "W7202264588",
+   "title": "Machine Learning-Based Portfolio Optimization Using Cross-Sectional Signals: Evidence from the NSE Market",
+   "doi": "https://doi.org/10.48084/etasr.19240",
+   "year": 2026,
+   "cited_by_count": 0,
+   "topics": [
+    {
+     "id": "T11326",
+     "name": "Stock Market Forecasting Methods",
+     "score": 0.999,
+     "subfield": "Management Science and Operations Research",
+     "field": "Decision Sciences",
+     "domain": "Social Sciences"
+    },
+    {
+     "id": "T10047",
+     "name": "Financial Markets and Investment Strategies",
+     "score": 0.0,
+     "subfield": "Finance",
+     "field": "Economics, Econometrics and Finance",
+     "domain": "Social Sciences"
+    },
+    {
+     "id": "T11413",
+     "name": "Risk and Portfolio Optimization",
+     "score": 0.0,
+     "subfield": "Management Science and Operations Research",
+     "field": "Decision Sciences",
+     "domain": "Social Sciences"
+    }
+   ]
+  }
+ ]
+}

@@ -5,7 +5,7 @@ category: manuscripts
 permalink: /publication/kazakh-spam-naive-bayes
 date: 2025-01-01
 authors:
-  - 'Zh. Lamasheva'
+  - 'Zhanar Lamasheva'
   - 'U. Makhazhanova'
   - 'A. Kassekeyeva'
   - 'Yerassyl Iskakov'

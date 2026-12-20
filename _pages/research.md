@@ -28,7 +28,6 @@ Research metrics
 Topic map
 ======
 <div class="viz-root">
-  <p class="viz-caption">How my papers connect to research topics. Topics are OpenAlex classifications; circle size shows how many of my papers fall under a topic. Hover or tap a node for details, drag to rearrange.</p>
   <div class="viz-legend" aria-hidden="true">
     <span class="viz-legend__item"><span class="viz-swatch viz-swatch--s1"></span>Social Sciences</span>
     <span class="viz-legend__item"><span class="viz-swatch viz-swatch--s2"></span>Physical Sciences</span>
@@ -44,7 +43,6 @@ Topic map
 Co-authorship network
 ======
 <div class="viz-root">
-  <p class="viz-caption">Everyone I have published with. Circle size shows the number of joint papers; lines link authors who wrote a paper together. Hover or tap a name to see shared papers.</p>
   <div class="viz-frame"><svg id="viz-coauthor-map" role="img" aria-label="Co-authorship network"></svg></div>
   <details class="viz-table">
     <summary>View as table</summary>

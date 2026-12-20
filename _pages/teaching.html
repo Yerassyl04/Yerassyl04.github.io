@@ -5,8 +5,13 @@ permalink: /teaching/
 author_profile: true
 ---
 
-{% include base_path %}
-
-{% for post in site.teaching reversed %}
-  {% include archive-single.html %}
+{% assign courses = site.teaching | sort: "date" | reverse %}
+{% for post in courses %}
+<div class="list__item">
+  <article class="archive__item">
+    <h2 class="archive__item-title">{{ post.title }}</h2>
+    <p>{{ post.type }}, <i>{{ post.venue }}</i>, {{ post.date | date: "%Y" }}</p>
+    {{ post.content | markdownify }}
+  </article>
+</div>
 {% endfor %}

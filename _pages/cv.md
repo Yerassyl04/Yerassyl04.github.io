@@ -25,7 +25,7 @@ Experience
   * Designed, assigned, and graded homework with constructive feedback for students and interns
   * Conducted personalized mentoring sessions to support student projects and concept mastery
 * **Junior Research Assistant**, L.N. Gumilyov Eurasian National University, Astana, Kazakhstan, Sep 2025 – Dec 2025
-  * Grant project AP26196337: Applying fuzzy logic and computer science to study imbalances in inter-industry linkages of the national economy of Kazakhstan
+  * Applying fuzzy logic and computer science to study imbalances in inter-industry linkages of the national economy of Kazakhstan
   * Reviewed scientific literature and systematized research findings
 
 Publications
